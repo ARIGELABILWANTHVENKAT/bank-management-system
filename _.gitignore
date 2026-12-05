@@ -1,0 +1,15 @@
+# Compiled binaries
+bms
+bms.exe
+*.o
+*.out
+*.exe
+
+# Runtime data file (contains customer records)
+accounts.dat
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
